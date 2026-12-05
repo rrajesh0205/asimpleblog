@@ -1,0 +1,94 @@
+{% extends 'base2.html' %}
+{% block content %}
+{% load static %}
+
+<!--
+<div class="myDiv">
+    <a href="">My Blog</a>
+</div>
+-->
+
+<!--    Made by Erik Terwan    -->
+<!--   24th of November 2015   -->
+<!--        MIT License        -->
+
+<nav role="navigation">
+  <div id="menuToggle">
+    <!-
+    A fake / hidden checkbox is used as click reciever,
+    so you can use the :checked selector on it.
+    -->
+
+    <input type="checkbox" />
+
+    <!-
+    Some spans to act as a hamburger.
+
+    They are acting like a real hamburger,
+    not that McDonalds stuff.
+    -->
+
+    <span></span>
+    <span></span>
+    <span></span>
+
+    <!-
+    Too bad the menu has to be inside of the button
+    but hey, it's pure CSS magic.
+    -->
+
+    <ul id="menu">
+      <a href='/'>
+
+          <li>Home</li></a>
+
+
+    </ul>
+  </div>
+</nav>
+</header>
+
+<div class="container">
+<div class="fonthome">My Personal Blog<span>.</span> <br></div>
+<p>Thoughts, notes and articles.</p>  
+<hr>
+<br>
+        <div class="article">
+            <div class="artbody">
+                <a href="{% url 'detail' article.pk %}">{{ article.title }}</a>
+            </div>
+            
+            <div class="artbody_new">
+                {{ article.body }}
+            </div>
+            <br>
+            
+                
+            {% if article.img.url != Null %}
+                <center> <div class="imagediv">
+                    <a href={{article.img.url}} data-fancybox data-caption="..">
+	                <img class='pop' src={{article.img.url}} alt="" />
+                    </a>
+                    
+                </center>
+            {% endif %}
+            <br>
+            <hr>
+            <div class="article1">
+                Posted on : {{ article.created_at }}
+                {% if article.updated_at != article.created_at %}
+                Post updated on : {{ article.updated_at }}
+                {% endif %}
+                <hr>
+                <a href="{% url 'article_edit' article.pk %}" class="tooltipedit">Edit this post.
+                <img src="{% static 'edit.png' %}" width = "16" height = "16"/></a>
+                    &nbsp;&nbsp;&nbsp;&nbsp;
+                <hr>
+                <a href="{% url 'delete' article.pk %}" class="tooltipedit" >Delete this post.
+                <img src="{% static 'trash.png' %}" width = "16" height = "16"/></a>
+                <hr>
+            </div>
+
+</div>
+<br>
+{% endblock %}
