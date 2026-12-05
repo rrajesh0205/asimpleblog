@@ -89,7 +89,7 @@ WSGI_APPLICATION = 'blog.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'blog',
+        'NAME': 'asimpleblog',
         'USER': 'postgres',
         'PASSWORD': 'Longines2',
         'HOST': 'localhost'
