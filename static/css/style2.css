@@ -43,7 +43,9 @@ a:active
 }
 
 a:hover{
-	color: #C5B358;
+    background: #DAB716;
+    /*text-decoration-line: overline underline;
+    text-decoration-style: wavy;*/
 }
 
 img.center {
@@ -460,4 +462,29 @@ input[type="submit"]:hover
     font-weight: 500;
     letter-spacing: -1px;
     color: #B19470;
+}
+
+.links {
+	background-color: #123;
+	background-image: linear-gradient(to bottom, #0003, transparent);
+	border-bottom: 1px solid #0003;
+	box-shadow: 0 0 32px #0003;
+	font-size: 2em;
+	font-weight: 300;
+}
+.links > a {
+	color: #9ab;
+	padding: .75em;
+	text-align: center;
+	text-decoration: none;
+	transition: all .5s;
+}
+.links > a:hover {
+	background: #ffffff06;
+	color: #adf;
+}
+.links > .line {
+	background: #68a;
+	height: 1px;
+	pointer-events: none;
 }
