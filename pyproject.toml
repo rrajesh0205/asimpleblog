@@ -1,4 +1,2 @@
 [tool.vercel]
 entrypoint = "blog.wsgi:application"
-[tool.vercel.scripts]
-build = "python build.py"
