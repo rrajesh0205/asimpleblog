@@ -1,0 +1,33 @@
+{
+  "name": "fluffy-ochre-elephant",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "mkdir -p dist && cp server.mjs service.mjs dist/ && cp -r static media dist/",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@prisma/composer": "0.40.0",
+    "@prisma/composer-prisma-cloud": "0.40.0",
+    "@prisma/orm-postgres": "8.0.0-rc.25",
+    "effect": "4.1.4",
+    "express": "^4.21.2",
+    "multer": "^2.0.2",
+    "pg": "^8.22.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0",
+    "esbuild": "^0.28.2",
+    "prisma": "8.0.0-rc.35"
+  },
+  "overrides": {
+    "effect": "4.1.4",
+    "@effect/platform-bun": "4.1.4",
+    "@effect/platform-node": "4.1.4",
+    "@effect/platform-node-shared": "4.1.4"
+  }
+}
