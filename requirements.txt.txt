@@ -1,7 +1,13 @@
-# Source - https://stackoverflow.com/q/78124848
-# Posted by Emilio, modified by community. See post 'Timeline' for change history
+# Source - https://stackoverflow.com/a/78125406
+# Posted by tijko
 # Retrieved 2026-12-07, License - CC BY-SA 4.0
 
+mysql-connector-python
+bs4
+pymysql
+pytest
+cryptography
+##
 asgiref==3.7.2
 backports.zoneinfo==0.2.1
 certifi==2024.2.2
