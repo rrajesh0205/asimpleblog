@@ -28,6 +28,7 @@ ALLOWED_HOSTS = [
     'localhost',
     '127.0.0.1',
     '.ngrok-free.dev',
+    'https://asimpleblog-git-main-rajesh-a5be.vercel.app/'
     
     
     
@@ -35,6 +36,7 @@ ALLOWED_HOSTS = [
 
 CSRF_TRUSTED_ORIGINS = [
     'http://localhost:8000',
+    'https://asimpleblog-git-main-rajesh-a5be.vercel.app/'
        
 ]
 
