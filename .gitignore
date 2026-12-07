@@ -6,3 +6,5 @@ __pycache__/
 media/pics/*
 !media/pics/.gitkeep
 db.sqlite3
+.prisma-composer/
+.alchemy/
