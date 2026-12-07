@@ -28,16 +28,12 @@ ALLOWED_HOSTS = [
     'localhost',
     '127.0.0.1',
     '.ngrok-free.dev',
-    'https://asimpleblog-git-main-rajesh-a5be.vercel.app/'
-    
-    
-    
-    ]
+    '.vercel.app',  # Covers all your Vercel preview and production domains
+]
 
 CSRF_TRUSTED_ORIGINS = [
     'http://localhost:8000',
-    'https://asimpleblog-git-main-rajesh-a5be.vercel.app/'
-       
+    'https://asimpleblog-git-main-rajesh-a5be.vercel.app',
 ]
 
 
@@ -90,14 +86,14 @@ WSGI_APPLICATION = 'blog.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'asimpleblog',
-        'USER': 'postgres',
-        'PASSWORD': 'Longines2',
-        'HOST': 'localhost'
+        'ENGINE': 'django.db.backends.mysql',
+        'NAME': os.environ.get('DB_NAME', 'asimpleblog'),
+        'USER': os.environ.get('DB_USER', 'root'),
+        'PASSWORD': os.environ.get('DB_PASSWORD', ''),
+        'HOST': os.environ.get('DB_HOST', 'localhost'),
+        'PORT': os.environ.get('DB_PORT', '3306'),
     }
 }
-
 
 # Password validation
 # https://docs.djangoproject.com/en/2.0/ref/settings/#auth-password-validators
